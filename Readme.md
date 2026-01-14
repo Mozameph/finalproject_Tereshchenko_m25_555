@@ -76,3 +76,6 @@ CLI приложение для взаимодействия с криптопо
 Показать курс конкретной валюты:
 
 `show-rates --currency BTC`
+
+## Asciinema
+https://asciinema.org/a/jfrmG1bZr7VHRsIY
